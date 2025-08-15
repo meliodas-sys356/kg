@@ -10,10 +10,10 @@
 .top {
   align-items: center;
   justify-content: center;
-  gap: 118px;
+  gap: 15px;
   min-height: 100px;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
 }
 .ew:hover {
   background-color: #ffbb42;
@@ -31,7 +31,7 @@
 ul {
   display: flex;
   gap: 20px;
-  flex-wrap: wrap;
+  flex-direction: column;
 }
 .book {
   background-color: #709dca;
@@ -69,6 +69,7 @@ h1 {
 .ty {
   text-align: center;
   padding-top: 5px;
+  padding-bottom: 15px;
 }
 input {
   /* text-align: center; */
@@ -329,6 +330,7 @@ input::placeholder {
   max-width: 302px;
   width: 100%;
   min-height: 150px;
+  padding-top: 10px;
 }
 .fda {
   color: #f6772c;
@@ -338,6 +340,7 @@ input::placeholder {
   display: block;
   display: inline-block;
   padding-right: 59px;
+  padding-top: 10px;
 }
 span {
   color: #b4c0c4;
@@ -418,7 +421,7 @@ span {
 }
 .rev {
   text-align: center;
-  padding-top: 15px;
+  padding-top: 9px;
 }
 .zza {
   background-color: #ffbb42;
@@ -463,7 +466,8 @@ span {
   justify-content: space-between;
   align-items: flex-start;
   /* flex-direction: column; */
-  gap: 20px;
+  gap: 17px;
+  padding-bottom: 20px;
 }
 .cz{
   margin-top: 20px;
