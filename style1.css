@@ -477,7 +477,7 @@ span {
 @media screen and (max-width: 1024px){
   .fat-girl{
     justify-content: center;
-    padding: 30px;
+/*     padding: 15px; */
   }
 }
 @media screen and (max-width: 1000px){
@@ -521,3 +521,4 @@ span {
     }
   
 }
+
