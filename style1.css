@@ -12,8 +12,7 @@
   justify-content: center;
   gap: 15px;
   min-height: 100px;
-  display: flex;
-  flex-direction: column;
+  display: flex;  
 }
 .ew:hover {
   background-color: #ffbb42;
@@ -478,11 +477,13 @@ span {
 @media screen and (max-width: 1024px){
   .fat-girl{
     justify-content: center;
+    padding: 30px;
   }
 }
 @media screen and (max-width: 1000px){
   .sub{
     justify-content: center;
+    padding: 30px;
   }
 }
 @media screen and (max-width: 588px){
@@ -493,6 +494,7 @@ span {
 @media screen and (max-width: 690px){
  ul{
   justify-content: center;
+  flex-direction: column;
  }
 }
 @media screen and (max-width: 799px){
@@ -512,4 +514,10 @@ span {
     justify-content: center;  
   }
 
+}
+@media screen and (max-width: 600px){
+    .top{
+        flex-direction: column;
+    }
+  
 }
